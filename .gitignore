@@ -1,0 +1,16 @@
+# Dependencias
+node_modules/
+vendor/
+
+# Entornos
+.env
+
+# Docker
+mysql-data/
+data/
+
+# Logs
+*.log
+
+# Sistema
+.DS_Store
